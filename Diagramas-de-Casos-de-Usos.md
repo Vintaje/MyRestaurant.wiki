@@ -21,10 +21,10 @@ mensajes de clientes y visualizar informes
 ![](https://github.com/Vintaje/MyRestaurant/blob/develop/diagramaadmin.PNG)
 
 En el siguiente diagrama mostramos como trabajara el/los camareros con la aplicación
-móvil, con ella podrán como primer paso Logearse y a partir de ahí podrán visualizar ,
+móvil, con ella podrán como primer paso Logearse y a partir de ahí podrán visualizar,
 reservas, mesas y notificaciones de cocina y crear comandas y enviarlas
 ![](https://github.com/Vintaje/MyRestaurant/blob/develop/diagramacamarero.PNG)
 
-Aplicación del Cliente: Sin duda este sistema es el que mas casos de uso engloba ya que
+Aplicación del Cliente. Sin duda este sistema es el que mas casos de uso engloba ya que
 recoge todas y cada una de las acciones que puede hacer el cliente
 ![](https://github.com/Vintaje/MyRestaurant/blob/develop/diagramacliente.PNG)
