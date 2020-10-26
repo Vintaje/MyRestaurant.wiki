@@ -1,1 +1,12 @@
-Welcome to the MyRestaurant wiki!
+Wiki de MyRestaurant, en esta wiki podrás encontrar todos los apartados de la documentación realizada para la Aplicación
+
+# PAGINAS:
+
+- [Idea de Proyecto](https://github.com/Vintaje/MyRestaurant/wiki/Presentacion)
+- [Analisis Funcional](https://github.com/Vintaje/MyRestaurant/wiki/Analisis-Funcional)
+- [Estudio de Mercado](https://github.com/Vintaje/MyRestaurant/wiki/Estudio-de-Mercado)
+- 
+- 
+- 
+- 
+- 
