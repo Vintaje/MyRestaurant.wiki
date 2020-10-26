@@ -11,4 +11,5 @@ En este punto nos encontramos que hay 5 tipos de actores. Estos son los siguient
 
 __Una vez vistos los actores vamos a visualizar como serían nuestros diagramas ordenados de menor a mayor escala:__
 
-> En el apartado de Cocina tendremos una aplicación simple de Escritorio donde se podrá realizar las acciones de visualizar las comandas enviadas y responder con una notificación al camarero responsable de la comanda cuando un plato esté listo
+En el apartado de Cocina tendremos una aplicación simple de Escritorio donde se podrá realizar las acciones de visualizar las comandas enviadas y responder con una notificación al camarero responsable de la comanda cuando un plato esté listo
+![](https://github.com/Vintaje/MyRestaurant/blob/develop/diagramacocina.PNG)
