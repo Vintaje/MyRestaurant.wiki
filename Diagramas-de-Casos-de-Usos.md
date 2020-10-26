@@ -26,5 +26,5 @@ reservas, mesas y notificaciones de cocina y crear comandas y enviarlas
 ![](https://github.com/Vintaje/MyRestaurant/blob/develop/diagramacamarero.PNG)
 
 Aplicación del Cliente: Sin duda este sistema es el que mas casos de uso engloba ya que
-recoge todas y cada una de las acciones que puede hacer el cliente:
+recoge todas y cada una de las acciones que puede hacer el cliente
 ![](https://github.com/Vintaje/MyRestaurant/blob/develop/diagramacliente.PNG)
