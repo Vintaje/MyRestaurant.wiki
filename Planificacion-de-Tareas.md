@@ -16,6 +16,7 @@ _Vamos a ver varios ejemplos de distintas tareas:_
 - Issues:
 > * Sector
 > * Ventajas y Desventajas 
+
 ![](https://github.com/Vintaje/MyRestaurant/blob/develop/mytarea1.PNG)
 
 
@@ -25,6 +26,7 @@ _Vamos a ver varios ejemplos de distintas tareas:_
 > * Recursos
 > * Herramientas
 > * Gestion de Riesgos
+
 ![](https://github.com/Vintaje/MyRestaurant/blob/develop/mytarea2.PNG)
 
 # Workflow
