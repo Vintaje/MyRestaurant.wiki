@@ -13,3 +13,18 @@ __Una vez vistos los actores vamos a visualizar como serían nuestros diagramas 
 
 En el apartado de Cocina tendremos una aplicación simple de Escritorio donde se podrá realizar las acciones de visualizar las comandas enviadas y responder con una notificación al camarero responsable de la comanda cuando un plato esté listo
 ![](https://github.com/Vintaje/MyRestaurant/blob/develop/diagramacocina.PNG)
+
+Desde la vista del gerente, tendremos las opciones de Logear en la aplicación y eso dará
+paso a las acciones de crear carta, modificar carta(Estas darán lugar a más acciones que
+serán para agregar, modificar y remover un item de la carta), visualizar reservas, leer
+mensajes de clientes y visualizar informes
+![](https://github.com/Vintaje/MyRestaurant/blob/develop/diagramaadmin.PNG)
+
+En el siguiente diagrama mostramos como trabajara el/los camareros con la aplicación
+móvil, con ella podrán como primer paso Logearse y a partir de ahí podrán visualizar ,
+reservas, mesas y notificaciones de cocina y crear comandas y enviarlas
+![](https://github.com/Vintaje/MyRestaurant/blob/develop/diagramacamarero.PNG)
+
+Aplicación del Cliente: Sin duda este sistema es el que mas casos de uso engloba ya que
+recoge todas y cada una de las acciones que puede hacer el cliente:
+![](https://github.com/Vintaje/MyRestaurant/blob/develop/diagramacliente.PNG)
