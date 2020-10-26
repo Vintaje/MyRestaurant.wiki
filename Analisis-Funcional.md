@@ -49,9 +49,9 @@ Representacion de entidades que manejaran las tareas:
 > o Platos-bebidas
 > o Precios
 * RI4: Comandas
-> o Numero Mesa
-> o Platos-bebidas pedidos
-> o Precio total
+> - Numero Mesa
+> - Platos-bebidas pedidos
+> - Precio total
 * RI5: Mensajes Responsable
 > o Remitente
 > o Mensaje
