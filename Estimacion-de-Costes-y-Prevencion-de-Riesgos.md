@@ -65,3 +65,19 @@ En el trabajo como Dev de Apps podemos encontrar los siguientes puntos:
 
 Como en toda oficina, se tendrá que adecuar para cumplir la normativa de prevención de riesgos, haciendo incapie en Salidas de Emergencias, sistemas de apagado de incendios, etc.
 
+
+## Riesgos del Proyecto
+
+En este caso tenemos varios puntos esenciales que si ocurren, resultaran en un gasto económico mayor o incluso la posibilidad de rescindir el contrato con el restaurante.
+
+Estos puntos son:
+> - Perdidas y problemas en el control de versiones(Codigo): Alargará la duración del proyecto, por ello se implementará el NAS indicado donde se realizaran copias de seguridad diarias de nuestros GitHubs
+> - Calidad del Proyecto
+
+Se espera que nada de esto ocurra pero para ello vamos a realzar las principales causas que llevan a dichos problemas, en este caso uno de los mayores problemas es no escoger una metodología adecuada para el desarrollo o no calcular bien la cantidad de empleados-desarrolladores necesarios para la escala del proyecto o inclusive la ineficiencia y falta de conocimientos necesarios por parte de cada empleado.
+
+Esos dos puntos enumerados se podrán subsanar o bien formando a todos los empleados de los conocimientos necesarios sobre metodología y desarrollo o su despido como medida radical si el problema asciende a algo mayor.
+
+Otro de los puntos claves que vamos a necesitar es una constante comunicación con el cliente para realizar la App adecuándose a sus requisitos específicos.
+
+Por ultimo y como hemos indicado anteriormente, cualquier riesgo posible puede llevar a cabo la finalización y despido de nuestra empresa por parte del restaurante para desarrollar la App, ya sea por mala calidad del producto o incluso no llegar a tiempo a entregas de desarrollo.
