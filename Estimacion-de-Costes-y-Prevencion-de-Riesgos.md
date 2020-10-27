@@ -1,6 +1,7 @@
 # Indice
 ### [Estimacion de Costes](https://github.com/Vintaje/MyRestaurant/wiki/Estimacion-de-Costes-y-Prevencion-de-Riesgos#estimacion-de-costes)
-### [Herramientas]()
+### [Financiacion]()
+### [Herramientas](https://github.com/Vintaje/MyRestaurant/wiki/Estimacion-de-Costes-y-Prevencion-de-Riesgos#herramientas-1)
 ### [Prevencion de Riesgos]()
 
 ## Estimacion de Costes
