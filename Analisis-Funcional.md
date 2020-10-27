@@ -4,20 +4,20 @@ Esta fase de analisis indica QUE hace el sistema y sus limitaciones.
 ## Reunimos las funciones de la Aplicación:
 > - RF1: Creación, identificación y modificación de usuarios
 > - RF2: Camarero/Cliente/Administración: Visualizar carta
-## Administración
+### Administración
 > - RF3: Creación de Carta del Restaurante
 > - RF4: Modificación del precio de los platos-bebidas agregados a la carta
 > - RF5: Gestión de Reservas
 > - RF6: Visualización de Informes
 > - RF7: Recibir y responder mensajes de los clientes
-## Cocina
+### Cocina
 > - RF8: Visualización de Comandas
 > - RF9: Notificación de platos a los camareros
-## Camarero
+### Camarero
 > - RF10: Camarero: Realizar comandas
 > - RF11: Camarero: Visualización de mesas y reservas
 > - RF12: Camarero: Visualizar notificaciones de Cocina
-## Cliente
+### Cliente
 > - RF13: Visualizar notificaciones
 > - RF14: Agregar y Editar valoraciones de platos
 > - RF15: Subida de fotos de platos
