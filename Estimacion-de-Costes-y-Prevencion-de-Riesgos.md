@@ -1,3 +1,7 @@
+# Indice
+## (1. Estimacion de Costes)[https://github.com/Vintaje/MyRestaurant/wiki/Estimacion-de-Costes-y-Prevencion-de-Riesgos#estimacion-de-costes]
+## (2. Herramientas)[]
+## (3. Prevencion de Riesgos)[]
 # Estimacion de Costes
 
 En la estimación de costes vamos a reunir todo lo que supone un gasto para el desarrollo de la App, en estos puntos se incluye todo el material usado(Hardware y software), locales, contratos de luz, agua e internet y los costes por contrato de los distintos empleados.
