@@ -3,8 +3,17 @@ Para ello vamos a enumerar ciertos elementos englobados en las clases indicadas 
 
 Vamos a empezar con los costes tecnológicos, en resumidas cuentas el Hardware y Software que utilizaremos:
 
+## Costes
+
+### Hardware-Software
 | SOFTWARE | COSTE |
 |----------|--------|
 | iPadian – Emulador iOS para Windows | 25€ / usuario |
 | GitHub Pro – Control de Versiones | 4€/usuario-mes = 16€ |
 | TOTAL | 41 € |
+
+### Costes de Contratacion
+| EMPLEADO | SUELDO |
+|----------|--------|
+| Desarrollador | 4h/dia(19.75€/hora) x 4 meses = 6320€ |
+| TOTAL | 6320 € |
