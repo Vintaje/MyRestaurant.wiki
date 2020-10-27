@@ -5,3 +5,7 @@ Vamos a empezar con los costes tecnológicos, en resumidas cuentas el Hardware y
 
 | SOFTWARE | COSTE |
 |----------|--------|
+| iPadian – Emulador iOS para Windows | 25€ / usuario |
+| GitHub Pro – Control de Versiones | 4€/usuario-mes = 16€ |
+|----------|--------|
+| TOTAL | 41 € |
