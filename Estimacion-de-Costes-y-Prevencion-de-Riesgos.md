@@ -34,13 +34,15 @@ La financiación de los costes indicados anteriormente se realizaran de la sigui
 En este punto recogeremos todo el software indicado anteriormente mas los gratuitos que usaremos para desarrollar.
 
 - Visual Studio Code 
-> Empezando por la parte de Desarrollo usaremos Visual Studio Code, un editor de texto basado en código abierto y con compatibilidad para Windows, Linux y macOS el cual nos permite con una serie de plugins-extensiones, desarrollar en los lenguajes necesarios e inclusive compilar.
+> Empezando por la parte de Desarrollo usaremos Visual Studio Code, un editor de texto basado en código abierto y con compatibilidad para Windows, Linux y macOS el cual nos permite con una serie de plugins-extensiones, desarrollar en los lenguajes necesarios e inclusive compilar.[ Enlace](https://code.visualstudio.com/)
 
 - GitHub 
-> Repositorio principal para nuestras aplicaciones con la que realizaremos el control de versiones, planificación del proyecto basándonos en metodologías agiles, etc.
+> Repositorio principal para nuestras aplicaciones con la que realizaremos el control de versiones, planificación del proyecto basándonos en metodologías agiles, etc.[ Enlace](http://github.com/)
 
 - Suite Office 365 
-> Suite de Ofimatica básica para realizar cualquier documentación necesaria por cualquier empleado. 
+> Suite de Ofimatica básica para realizar cualquier documentación necesaria por cualquier empleado.[ Enlace](https://www.microsoft.com/es-es/microsoft-365)
 
 - iPadian 
-> Emulador de sistemas iOS para Windows 10, en este caso las licencias proporcionadas  son de pago único y con una duración de por vida.
+> Emulador de sistemas iOS para Windows 10, en este caso las licencias proporcionadas  son de pago único y con una duración de por vida.[ Enlace](https://ipadian.net/)
+
+
