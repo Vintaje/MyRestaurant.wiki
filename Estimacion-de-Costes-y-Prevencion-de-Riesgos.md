@@ -3,14 +3,14 @@
 ### [Herramientas]()
 ### [Prevencion de Riesgos]()
 
-# Estimacion de Costes
+## Estimacion de Costes
 
 En la estimación de costes vamos a reunir todo lo que supone un gasto para el desarrollo de la App, en estos puntos se incluye todo el material usado(Hardware y software), locales, contratos de luz, agua e internet y los costes por contrato de los distintos empleados.
 Para ello vamos a enumerar ciertos elementos englobados en las clases indicadas anteriormente. Antes que nada hay que remarcar que en este proyecto solo trabajará 1 empleado, en este caso nosotros mismos
 
 Vamos a empezar con los costes tecnológicos, en resumidas cuentas el Hardware y Software que utilizaremos:
 
-## Costes
+### Costes
 
 ### Hardware-Software
 | SOFTWARE | COSTE |
@@ -53,9 +53,9 @@ En este punto recogeremos todo el software indicado anteriormente mas los gratui
 > Emulador de sistemas iOS para Windows 10, en este caso las licencias proporcionadas  son de pago único y con una duración de por vida.[ Enlace](https://ipadian.net/)
 
 
-# Prevencion de Riesgos
+## Prevencion de Riesgos
 
-## Riesgos Laborales
+### Riesgos Laborales
 
 Punto esencial donde vamos a reunir todos los riesgos posibles que pueden afectar a nuestros empleados.
 En el trabajo como Dev de Apps podemos encontrar los siguientes puntos:
@@ -71,7 +71,7 @@ En el trabajo como Dev de Apps podemos encontrar los siguientes puntos:
 Como en toda oficina, se tendrá que adecuar para cumplir la normativa de prevención de riesgos, haciendo incapie en Salidas de Emergencias, sistemas de apagado de incendios, etc.
 
 
-## Riesgos del Proyecto
+### Riesgos del Proyecto
 
 En este caso tenemos varios puntos esenciales que si ocurren, resultaran en un gasto económico mayor o incluso la posibilidad de rescindir el contrato con el restaurante.
 
