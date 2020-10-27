@@ -2,7 +2,7 @@
 ### [Estimacion de Costes](https://github.com/Vintaje/MyRestaurant/wiki/Estimacion-de-Costes-y-Prevencion-de-Riesgos#estimacion-de-costes)
 ### [Financiacion](https://github.com/Vintaje/MyRestaurant/wiki/Estimacion-de-Costes-y-Prevencion-de-Riesgos#financiacion-1)
 ### [Herramientas](https://github.com/Vintaje/MyRestaurant/wiki/Estimacion-de-Costes-y-Prevencion-de-Riesgos#herramientas-1)
-### [Prevencion de Riesgos]()
+### [Prevencion de Riesgos](https://github.com/Vintaje/MyRestaurant/wiki/Estimacion-de-Costes-y-Prevencion-de-Riesgos#prevencion-de-riesgos-1)
 
 ## Estimacion de Costes
 
