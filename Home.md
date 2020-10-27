@@ -2,11 +2,11 @@ Wiki de MyRestaurant, en esta wiki podrás encontrar todos los apartados de la d
 
 # PAGINAS:
 
-- [Idea de Proyecto](https://github.com/Vintaje/MyRestaurant/wiki/Presentacion)
-- [Analisis Funcional](https://github.com/Vintaje/MyRestaurant/wiki/Analisis-Funcional)
-- [Estudio de Mercado](https://github.com/Vintaje/MyRestaurant/wiki/Estudio-de-Mercado)
-- [Planificacion de Tareas](https://github.com/Vintaje/MyRestaurant/wiki/Planificacion-de-Tareas)
-- [Diagramas de Casos de Uso](https://github.com/Vintaje/MyRestaurant/wiki/Diagramas-de-Casos-de-Usos)
-- 
+- [1. Idea de Proyecto](https://github.com/Vintaje/MyRestaurant/wiki/Presentacion)
+- [2. Analisis Funcional](https://github.com/Vintaje/MyRestaurant/wiki/Analisis-Funcional)
+- [3. Estudio de Mercado](https://github.com/Vintaje/MyRestaurant/wiki/Estudio-de-Mercado)
+- [4. Planificacion de Tareas](https://github.com/Vintaje/MyRestaurant/wiki/Planificacion-de-Tareas)
+- [5. Diagramas de Casos de Uso](https://github.com/Vintaje/MyRestaurant/wiki/Diagramas-de-Casos-de-Usos)
+- [6. Estimacion de Costes y Prevencion de Riesgos](https://github.com/Vintaje/MyRestaurant/wiki/Estimacion-de-Costes-y-Prevencion-de-Riesgos)
 - 
 - 
