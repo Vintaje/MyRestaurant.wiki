@@ -1,2 +1,7 @@
 ![](https://github.com/Vintaje/MyRestaurant/blob/develop/designintro.PNG)
 ![](https://github.com/Vintaje/MyRestaurant/blob/develop/colordesign.PNG)
+![](https://github.com/Vintaje/MyRestaurant/blob/develop/design3.PNG)
+![](https://github.com/Vintaje/MyRestaurant/blob/develop/design4.PNG)
+![](https://github.com/Vintaje/MyRestaurant/blob/develop/design5.PNG)
+![](https://github.com/Vintaje/MyRestaurant/blob/develop/design6.PNG)
+![](https://github.com/Vintaje/MyRestaurant/blob/develop/design7.PNG)
