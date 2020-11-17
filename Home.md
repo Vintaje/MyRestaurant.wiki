@@ -8,5 +8,6 @@ Wiki de MyRestaurant, en esta wiki podrás encontrar todos los apartados de la d
 - [4. Planificacion de Tareas](https://github.com/Vintaje/MyRestaurant/wiki/Planificacion-de-Tareas)
 - [5. Diagramas de Casos de Uso](https://github.com/Vintaje/MyRestaurant/wiki/Diagramas-de-Casos-de-Usos)
 - [6. Estimacion de Costes y Prevencion de Riesgos](https://github.com/Vintaje/MyRestaurant/wiki/Estimacion-de-Costes-y-Prevencion-de-Riesgos)
-- 
-- 
+- [7. Diseño de la Interfaz(Cliente)](https://github.com/Vintaje/MyRestaurant/wiki/Dise%C3%B1o-de-Interfaz(Cliente))
+- [8. Diseño de la Interfaz(Camarero)](https://github.com/Vintaje/MyRestaurant/wiki/Dise%C3%B1o-de-Interfaz(Camarero))
+- [9. Diseño de la Interfaz(Cocina)](https://github.com/Vintaje/MyRestaurant/wiki/Dise%C3%B1o-de-Interfaz(Cocina))
