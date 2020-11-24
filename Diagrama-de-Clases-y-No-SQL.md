@@ -14,3 +14,8 @@ Una vez explicado la Cardinalidad, mostraremos en cada Clase una serie de variab
 
 Para finalizar, este es el resultado del estudio de las Clases que utilizaremos
 ![](https://github.com/Vintaje/MyRestaurant/blob/develop/diagramaClases.png)
+
+# Diagrama NoSQL
+
+Para nuestro apartado de NoSQL hemos optado por reutilizar el Diagrama Anterior eliminando los metodos de cada Clase, ademas adjuntamos imagenes del texto resultante de agregar datos a nuestra Base de Datos NoSQL de Firebase
+![](https://github.com/Vintaje/MyRestaurant/blob/develop/nosqlDiagram.png)
