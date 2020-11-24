@@ -11,3 +11,4 @@ Wiki de MyRestaurant, en esta wiki podrás encontrar todos los apartados de la d
 - [7. Diseño de la Interfaz(Cliente)](https://github.com/Vintaje/MyRestaurant/wiki/Dise%C3%B1o-de-Interfaz(Cliente))
 - [8. Diseño de la Interfaz(Camarero)](https://github.com/Vintaje/MyRestaurant/wiki/Dise%C3%B1o-de-Interfaz(Camarero))
 - [9. Diseño de la Interfaz(Cocina)](https://github.com/Vintaje/MyRestaurant/wiki/Dise%C3%B1o-de-Interfaz(Cocina))
+- [10. Diagrama de Clases y NoSQL](https://github.com/Vintaje/MyRestaurant/wiki/Diagrama-de-Clases-y-No-SQL)
