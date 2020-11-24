@@ -23,15 +23,18 @@ Para nuestro apartado de NoSQL hemos optado por reutilizar el Diagrama Anterior 
 A continuacion mostraremos varios ejemplos de algunas relaciones:
 ### Relacion de Usuario-Cliente -> Visita -> Pedido -> Comanda -> Item Comanda
 * Estructura de Usuario-Cliente
+
 ![](https://github.com/Vintaje/MyRestaurant/blob/develop/relacion1.PNG)
 
 * Estructura de Visita
 ```
 Se relaciona con el Cliente gracias a la variable **idUsuario** y a su vez con el Pedido con **idPedido**
 ```
+
 ![](https://github.com/Vintaje/MyRestaurant/blob/develop/relacion2.PNG)
 
 * Estructura de Pedido
+
 ![](https://github.com/Vintaje/MyRestaurant/blob/develop/relacion3.PNG)
 
 * Estructura de Comanda
@@ -39,7 +42,9 @@ Se relaciona con el Cliente gracias a la variable **idUsuario** y a su vez con e
 Se relaciona con su pedido mediante **idPedido**
 Contiene cada uno de los platos de la comanda en forma de Objeto compuesto por {**idPlato**, **observaciones**, **status**}, relacionando cada plato con el que hay en la carta del restaurante
 ```
+
 ![](https://github.com/Vintaje/MyRestaurant/blob/develop/relacion4.PNG)
 
 * Estructura de cada Plato
+
 ![](https://github.com/Vintaje/MyRestaurant/blob/develop/relacion5.PNG)
