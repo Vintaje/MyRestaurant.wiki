@@ -1,0 +1,6 @@
+![](https://github.com/Vintaje/MyRestaurant/blob/develop/docImages/3analisis1.PNG)
+![](https://github.com/Vintaje/MyRestaurant/blob/develop/docImages/3analisis2.PNG)
+![](https://github.com/Vintaje/MyRestaurant/blob/develop/docImages/3analisis3.PNG)
+![](https://github.com/Vintaje/MyRestaurant/blob/develop/docImages/3analisis4.PNG)
+![](https://github.com/Vintaje/MyRestaurant/blob/develop/docImages/3analisis5.PNG)
+![](https://github.com/Vintaje/MyRestaurant/blob/develop/docImages/3analisis6.PNG)
