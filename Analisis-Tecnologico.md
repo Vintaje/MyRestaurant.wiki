@@ -1,1 +1,0 @@
-![](https://github.com/Vintaje/MyRestaurant/blob/develop/analisistecnologico.PNG)
