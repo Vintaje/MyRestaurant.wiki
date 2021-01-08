@@ -10,3 +10,4 @@ Wiki de MyRestaurant, en esta wiki podrás encontrar todos los apartados de la d
 - [6. Pruebas](https://github.com/Vintaje/MyRestaurant/wiki/Pruebas)
 - [7. Lanzamiento](https://github.com/Vintaje/MyRestaurant/wiki/Lanzamiento)
 - [8. Conclusiones](https://github.com/Vintaje/MyRestaurant/wiki/Conclusiones)
+- [9. Manual de Usuario](https://github.com/Vintaje/MyRestaurant/wiki/9.-Manual-de-Usuario)
